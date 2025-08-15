@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Performance-dashboard/static/css/main.cf890fdb.css",
+    "main.js": "/Performance-dashboard/static/js/main.83167c8c.js",
+    "static/js/453.65a1ccb4.chunk.js": "/Performance-dashboard/static/js/453.65a1ccb4.chunk.js",
+    "index.html": "/Performance-dashboard/index.html",
+    "main.cf890fdb.css.map": "/Performance-dashboard/static/css/main.cf890fdb.css.map",
+    "main.83167c8c.js.map": "/Performance-dashboard/static/js/main.83167c8c.js.map",
+    "453.65a1ccb4.chunk.js.map": "/Performance-dashboard/static/js/453.65a1ccb4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf890fdb.css",
+    "static/js/main.83167c8c.js"
+  ]
+}
